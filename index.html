@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tea-House</title>
+  <!-- tailwind-cdn link -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- font-awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+  <div
+    class="parent-div flex flex-col md:flex-row justify-between items-center  min-h-[200px] container mx-auto max-w-[1200px]">
+    <div class="left-div  min-h-[200px]">
+      <h1 class="text-[80px]">It's good <br>
+        tea time at The <br>Tea House</h1>
+      <p class="text-[18px] my-10">Tea and Botanical Solutions Supplier Give Optimum <br> Satisfaction To Your Taste
+        Buds.</p>
+      <button
+        class=" text-xl text-white rounded-lg w-[200px] h-[64px] bg-gradient-to-r from-[#ff8938] to-[#ff0000]"><span>
+          Explore me
+        </span> <i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+    </div>
+    <div class="right-div relative  min-h-[200px] flex flex-col gap-10 ">
+      <img src="images/banner.png" class="relative top-[150px] ">
+      <div class=" flex items-center rounded-lg shadow-md bg-white w-[255px] h-[100px] relative left-[80px]">
+        <span class="text-4xl"><i class="fa-solid fa-star"></i></span>
+        <div class="ml-4">
+          <p class="text-4xl font-bold">5.00</p>
+          <p>Trust Pilot Ratings</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Products Section -->
+  <section class="py-8 lg:py-24 container mx-auto max-w-[1200px]">
+    <!-- Title -->
+    <div class="text-center mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold mb-5">
+        Our Featured Products
+      </h1>
+      <p class="text-gray-600 max-w-xl mx-auto">
+        There are many variations of passages of Lorem Ipsum available, but
+        the majority have suffered alteration in some form, by injected
+        humour, or randomised words which don't look even slightly
+        believable.
+      </p>
+    </div>
+    <!-- Grid Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+      <!-- Product Card -->
+      <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+        <img class="mx-auto pt-4" src="images/tea-1.png" alt="" />
+        <div class="p-4">
+          <h2 class="font-bold text-xl">Milk Tea</h2>
+          <p class="text-gray-600">
+            Creamer could be replaced by fresh milk
+          </p>
+        </div>
+      </div>
+      <!-- Product Card -->
+      <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+        <img class="mx-auto pt-4" src="images/tea-2.png" alt="" />
+        <div class="p-4">
+          <h2 class="font-bold text-xl">Black Tea</h2>
+          <p class="text-gray-600">
+            Creamer could be replaced by fresh milk
+          </p>
+        </div>
+      </div>
+      <!-- Product Card -->
+      <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+        <img class="mx-auto pt-4" src="images/tea-3.png" alt="" />
+        <div class="p-4">
+          <h2 class="font-bold text-xl">Green Tea</h2>
+          <p class="text-gray-600">
+            Creamer could be replaced by fresh milk
+          </p>
+        </div>
+      </div>
+      <!-- Product Card -->
+      <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+        <img class="mx-auto pt-4" src="images/tea-4.png" alt="" />
+        <div class="p-4">
+          <h2 class="font-bold text-xl">Lemon Tea</h2>
+          <p class="text-gray-600">
+            Creamer could be replaced by fresh milk
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Great Tea, Freshly Presented section -->
+  <div class="parent container mx-auto max-w-[1200px]  flex flex-col md:flex-row gap-5 mb-20 ">
+    <div class="left  md:w-1/2  grid grid-cols-2 grid-rows-3 gap-3">
+      <div class="bg-gradient-to-r from-red-100 to-red-50 rounded-xl"></div>
+      <div class="bg-orange-50 rounded-xl  row-span-2">
+        <img class="mx-auto my-3" src="images/fresh-1.png" alt="" />
+      </div>
+      <div class=" bg-stone-100 rounded-xl row-span-2 ">
+        <img class="mx-auto my-3" src="images/fresh-2.png" alt="" />
+      </div>
+      <div class="bg-gradient-to-r from-stone-200 to-stone-100 rounded-xl"></div>
+    </div>
+    <div class="right  md:w-1/2">
+      <h2 class="text-5xl manrope_font font-bold ">Great Tea, Freshly <br> Presented</h2>
+      <p class="my-8 manrope_font">
+        The meaning of gong cha is chanese is to provide the best tea to emperor from all possessions . It represents
+        the highest quality and self expectation. Establishing in 2006, Gong cha had been deeply appreciated by its
+        custoers because of good words of mouth and unique customized service orginated from Taiwan.
+      </p>
+      <h1 class="font-bold manrope_font">Unique Taste</h1>
+      <p class="my-5 manrope_font">A Unique and different style from other teapots gives a luxurious and minimalist
+        impression</p>
+      <h1 class="font-bold manrope_font">Premium Quality</h1>
+      <p class="mt-5 manrope_font">Premium Quality that makes tea more elegant and more durable when you use it.</p>
+    </div>
+  </div>
+
+  <!-- Reviews Section -->
+  <section class="mb-24 container mx-auto max-w-[1200px] ">
+    <div
+      class="bg-gradient-to-r from-orange-500 to-red-500 rounded-xl grid grid-cols-1 lg:grid-cols-2
+       text-white px-7 md:px-16">
+      
+       <!-- Text Section -->
+      <div class="flex justify-center items-center overflow-hidden">
+        <div class="w-5/6">
+          <h1 class="text-5xl font-bold mb-5 mt-10"> Meet Our Super Clients </h1>
+          <p class="mb-5"> There are many variations of passages of Lorem Ipsum available, but the majority have
+            suffered alteration in some form, by injected humour, or randomised words which don't look even slightly
+            believable. </p> <button class="bg-white text-orange-700 px-3 py-2 rounded-lg"> Show All </button>
+        </div>
+      </div> 
+      
+      
+      <!-- Reviews Card Section -->
+        <div class="relative py-24 "> 
+          
+        <!-- Middle Card -->
+        <div class="absolute z-10 top-44 md:top-52">
+          <div class="h-56 w-full md:w-3/4 bg-white text-black rounded-lg flex items-center px-5">
+            <div class="absolute -top-5 -left-5 bg-white rounded-full"> <img class="p-1" src="images/client.png"
+                alt="" /> </div>
+            <div>
+              <p class="text-gray-500 mb-5"> We are providing the best and suitable home insurance services for the
+                people who are interested to treatment </p>
+              <h1 class="font-bold">Ilham Yuda</h1> <small class="font-bold text-gray-500">Businessman</small>
+            </div>
+          </div>
+        </div> 
+        
+        <!-- top card -->
+        <div
+          class="relative left-8 md:left-32 h-56 w-full md:w-3/4 bg-white text-black rounded-lg flex items-center px-5 opacity-40">
+          <div class="absolute -top-5 -left-5 bg-white rounded-full"> <img class="p-1" src="images/client.png" alt="" />
+          </div>
+          <div>
+            <p class="text-gray-500 mb-5"> We are providing the best and suitable home insurance services for the people
+              who are interested to treatment </p>
+            <h1 class="font-bold">Ilham Yuda</h1> <small class="font-bold text-gray-500">Businessman</small>
+          </div>
+        </div> 
+        
+        <!-- bottom card -->
+        <div
+          class="relative left-8 md:left-32 top-10 h-56 w-full md:w-3/4 bg-white text-black rounded-lg flex items-center px-5 opacity-40">
+          <div class="absolute -top-5 -left-5 bg-white rounded-full"> <img class="p-1" src="images/client.png" alt="" />
+          </div>
+          <div>
+            <p class="text-gray-500 mb-5"> We are providing the best and suitable home insurance services for the people
+              who are interested to treatment </p>
+            <h1 class="font-bold">Ilham Yuda</h1> <small class="font-bold text-gray-500">Businessman</small>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+</body>
+
+</html>
